@@ -1,6 +1,6 @@
 cask "nool-notch" do
-  version "0.12.2"
-  sha256 "dfe1173b6d608d36d90a6fbb479db31a9f10f574653c1ce9f222c0d189856ebd"
+  version "0.13.0"
+  sha256 "12f46d5055fd67d1c8db685b2169772dd5e4d297e0a9cb22893f7aeb854e6415"
 
   url "https://github.com/nail00749/nool_notch/releases/download/v#{version}/NooLApp-v#{version}-arm64.zip"
   name "NooL App"
